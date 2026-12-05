@@ -1,0 +1,10 @@
+{
+  "versionCode": 3,
+  "versionName": "0.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/ziadeltaky/ziadex-survey-releases/main/apk/ZiadEX-Survey-0.3.0.apk",
+  "sha256": "e29b763457060d51f7f820fe62da367fd14b4f121c8008728e1873e731c486e9",
+  "sizeBytes": 10240716,
+  "notesEn": "First release-signed build. Adds in-app updates (Settings > Data > Updates).",
+  "notesAr": "أول نسخة موقّعة بمفتاح الإصدار. تضيف التحديث من داخل التطبيق (الإعدادات > البيانات > التحديثات).",
+  "minSdk": 26
+}
