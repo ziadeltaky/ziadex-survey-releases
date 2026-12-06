@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "0.6.0",
-  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.6.0/ZiadEX-Survey-0.6.0.apk",
-  "sha256": "532fcd33117f7f886672c1abefdcec4ba9719fffde7ce0fd83cfc8006f0bd0c3",
-  "sizeBytes": 10699656,
-  "notesEn": "New sewer line leveling (HI, inverts from slope, crown/bedding/trench levels and staff readings, depths, PDF with signatures). Professional TIN engine: breaklines, exact boundary clipping, surface manager, TIN-to-TIN cut/fill with region map and PDF.",
-  "notesAr": "ميزانية خطوط الصرف الجديدة (منسوب خط النظر، مناسيب القاع من الميل، مناسيب الظهر والفرشة وقاع الحفر وقراءات القامة، الأعماق، PDF بالتوقيعات). محرك TIN احترافي: خطوط انكسار، قص دقيق بالحدود، إدارة الأسطح، حفر وردم بين سطحين بخريطة مناطق وتقرير PDF.",
+  "versionCode": 8,
+  "versionName": "0.7.0",
+  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.7.0/ZiadEX-Survey-0.7.0.apk",
+  "sha256": "b993117ab6716d385e83ef80c07040bf58a0de2b9493e77e826eb9bd94847add",
+  "sizeBytes": 10716040,
+  "notesEn": "Light theme by default. Update check on every launch with Update now / Remind me later. Sewer leveling by whole section between two manholes: stations generated from length and pipe length, start/end levels only, interpolated or surveyed ground, end-invert check, full-section PDF. Lighter survey workspace with a slim collapsible palette and icon-and-name tool pills.",
+  "notesAr": "الوضع الفاتح افتراضيًا. فحص التحديث عند كل تشغيل مع «حدّث الآن / ذكّرني لاحقًا». ميزانية الصرف لقطاع كامل بين غرفتين: توليد المحطات من الطول وطول الماسورة، إدخال مناسيب البداية والنهاية فقط، منسوب أرض مستكمَل أو مرصود، فحص منسوب النهاية، وPDF للقطاع كاملًا. مساحة رسم أخف بلوحة أدوات نحيفة قابلة للطي وأدوات بأيقونة واسم.",
   "minSdk": 26
 }
