@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "0.7.0",
-  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.7.0/ZiadEX-Survey-0.7.0.apk",
-  "sha256": "b993117ab6716d385e83ef80c07040bf58a0de2b9493e77e826eb9bd94847add",
-  "sizeBytes": 10716040,
-  "notesEn": "Light theme by default. Update check on every launch with Update now / Remind me later. Sewer leveling by whole section between two manholes: stations generated from length and pipe length, start/end levels only, interpolated or surveyed ground, end-invert check, full-section PDF. Lighter survey workspace with a slim collapsible palette and icon-and-name tool pills.",
-  "notesAr": "الوضع الفاتح افتراضيًا. فحص التحديث عند كل تشغيل مع «حدّث الآن / ذكّرني لاحقًا». ميزانية الصرف لقطاع كامل بين غرفتين: توليد المحطات من الطول وطول الماسورة، إدخال مناسيب البداية والنهاية فقط، منسوب أرض مستكمَل أو مرصود، فحص منسوب النهاية، وPDF للقطاع كاملًا. مساحة رسم أخف بلوحة أدوات نحيفة قابلة للطي وأدوات بأيقونة واسم.",
+  "versionCode": 9,
+  "versionName": "0.7.1",
+  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.7.1/ZiadEX-Survey-0.7.1.apk",
+  "sha256": "4eff03e0da1b65aef3699573ca109f773526ca5028e0758c2107621e5365f535",
+  "sizeBytes": 10732404,
+  "notesEn": "Fixed logo in light and dark themes. English screens now run left to right even on an Arabic phone. Sewer leveling: clearer mm labels and slope help. New sewer PDF laid out like the site sheet: letterhead (client, consultant, contractor) and signature boxes on every page; one page unless the table is long.",
+  "notesAr": "شعار ثابت في الوضعين الفاتح والداكن. الواجهة الإنجليزية من اليسار حتى لو كانت لغة الهاتف عربية. ميزانية الصرف: توضيح المليمتر وشرح الميل. تقرير PDF جديد بتنسيق شيت الموقع: ترويسة (المالك، الاستشاري، المقاول) وخانات توقيع في كل صفحة؛ صفحة واحدة إلا إذا طال الجدول.",
   "minSdk": 26
 }
