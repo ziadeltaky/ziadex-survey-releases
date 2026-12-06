@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "0.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/ziadeltaky/ziadex-survey-releases/main/apk/ZiadEX-Survey-0.3.1.apk",
-  "sha256": "22518a2c9f71ec5447ce3a4bf05541393de22d53a9181a61b482eda7a10725d6",
-  "sizeBytes": 10240716,
-  "notesEn": "Test update: the home screen now shows the installed version.",
-  "notesAr": "تحديث تجريبي: الشاشة الرئيسية تعرض الآن رقم الإصدار المثبت.",
+  "versionCode": 5,
+  "versionName": "0.4.0",
+  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.4.0/ZiadEX-Survey-0.4.0.apk",
+  "sha256": "e647fe4f1a9476b076ee09979a5833b93817d183db9c61bbe7dab42fc203d75b",
+  "sizeBytes": 10339016,
+  "notesEn": "New GO (map, saved targets, close-range guidance), smoother CAD, fixed decimal input, expanded sewer/road/construction tables with profiles and cross-sections, new home and settings.",
+  "notesAr": "GO جديد (خريطة، أهداف محفوظة، توجيه قريب)، رسم أسهل، إصلاح إدخال الكسور العشرية، جداول صرف وطرق وإنشاءات موسّعة مع قطاعات، وواجهة رئيسية وإعدادات جديدة.",
   "minSdk": 26
 }
