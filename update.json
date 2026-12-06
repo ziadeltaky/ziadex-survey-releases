@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5.0",
-  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.5.0/ZiadEX-Survey-0.5.0.apk",
-  "sha256": "23aaa020a5e758ae3a8f52fe136cfd6613f94794230b66f318b96871d3b79698",
-  "sizeBytes": 10552200,
-  "notesEn": "New Volume & Earthworks section (TIN surfaces, exact cut/fill between surveys or to a level, saved calculations, PDF report), import of SDR, GSI, RW5, DXF, LandXML, KML/KMZ, new exports, Field Tools first on home.",
-  "notesAr": "قسم جديد لحساب الكميات (أسطح TIN، حفر وردم دقيق بين رفعين أو لمنسوب، حسابات محفوظة، تقرير PDF)، استيراد SDR وGSI وRW5 وDXF وLandXML وKML/KMZ، تصديرات جديدة، وأدوات الموقع أولًا في الرئيسية.",
+  "versionCode": 7,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.6.0/ZiadEX-Survey-0.6.0.apk",
+  "sha256": "532fcd33117f7f886672c1abefdcec4ba9719fffde7ce0fd83cfc8006f0bd0c3",
+  "sizeBytes": 10699656,
+  "notesEn": "New sewer line leveling (HI, inverts from slope, crown/bedding/trench levels and staff readings, depths, PDF with signatures). Professional TIN engine: breaklines, exact boundary clipping, surface manager, TIN-to-TIN cut/fill with region map and PDF.",
+  "notesAr": "ميزانية خطوط الصرف الجديدة (منسوب خط النظر، مناسيب القاع من الميل، مناسيب الظهر والفرشة وقاع الحفر وقراءات القامة، الأعماق، PDF بالتوقيعات). محرك TIN احترافي: خطوط انكسار، قص دقيق بالحدود، إدارة الأسطح، حفر وردم بين سطحين بخريطة مناطق وتقرير PDF.",
   "minSdk": 26
 }
