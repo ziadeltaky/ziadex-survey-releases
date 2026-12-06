@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.0",
-  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.4.0/ZiadEX-Survey-0.4.0.apk",
-  "sha256": "e647fe4f1a9476b076ee09979a5833b93817d183db9c61bbe7dab42fc203d75b",
-  "sizeBytes": 10339016,
-  "notesEn": "New GO (map, saved targets, close-range guidance), smoother CAD, fixed decimal input, expanded sewer/road/construction tables with profiles and cross-sections, new home and settings.",
-  "notesAr": "GO جديد (خريطة، أهداف محفوظة، توجيه قريب)، رسم أسهل، إصلاح إدخال الكسور العشرية، جداول صرف وطرق وإنشاءات موسّعة مع قطاعات، وواجهة رئيسية وإعدادات جديدة.",
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "apkUrl": "https://github.com/ziadeltaky/ziadex-survey-releases/releases/download/v0.5.0/ZiadEX-Survey-0.5.0.apk",
+  "sha256": "23aaa020a5e758ae3a8f52fe136cfd6613f94794230b66f318b96871d3b79698",
+  "sizeBytes": 10552200,
+  "notesEn": "New Volume & Earthworks section (TIN surfaces, exact cut/fill between surveys or to a level, saved calculations, PDF report), import of SDR, GSI, RW5, DXF, LandXML, KML/KMZ, new exports, Field Tools first on home.",
+  "notesAr": "قسم جديد لحساب الكميات (أسطح TIN، حفر وردم دقيق بين رفعين أو لمنسوب، حسابات محفوظة، تقرير PDF)، استيراد SDR وGSI وRW5 وDXF وLandXML وKML/KMZ، تصديرات جديدة، وأدوات الموقع أولًا في الرئيسية.",
   "minSdk": 26
 }
